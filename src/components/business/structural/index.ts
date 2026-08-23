@@ -1,0 +1,12 @@
+export { default as BusinessHeroSection } from "../common/BusinessHeroSection";
+export { default as BusinessAboutSection } from "../common/BusinessAboutSection";
+export { default as BusinessServicesSection } from "../common/BusinessServicesSection";
+export { default as BusinessCapabilitiesSection } from "../common/BusinessCapabilitiesSection";
+export { default as BusinessIndustriesSection } from "../common/BusinessIndustriesSection";
+export { default as BusinessHighlightsSection } from "../common/BusinessHighlightsSection";
+export { default as BusinessProcessSection } from "../common/BusinessProcessSection";
+export { default as BusinessWhyChooseSection } from "../common/BusinessWhyChooseSection";
+export { default as BusinessFeaturedProjectsSection } from "../common/BusinessFeaturedProjectsSection";
+export { default as BusinessFaqSection } from "../common/BusinessFaqSection";
+export { default as BusinessCtaSection } from "../common/BusinessCtaSection";
+export { default as RelatedBusinessesSection } from "./RelatedBusinessesSection";

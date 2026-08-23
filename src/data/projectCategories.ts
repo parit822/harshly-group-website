@@ -1,0 +1,17 @@
+export const PROJECT_CATEGORIES = [
+  { id: 1, title: "Infrastructure", count: 12 },
+  { id: 2, title: "Industrial", count: 8 },
+  { id: 3, title: "Construction", count: 15 },
+  { id: 4, title: "Automation", count: 10 },
+  { id: 5, title: "Pipeline", count: 7 },
+  { id: 6, title: "Chemical", count: 9 },
+  { id: 7, title: "Water & Enviro", count: 11 },
+  { id: 8, title: "Structural Engineering", count: 6 },
+  { id: 9, title: "Fire Safety", count: 5 },
+  { id: 10, title: "Electrical", count: 8 },
+  { id: 11, title: "Mechanical", count: 9 },
+  { id: 12, title: "Pharmaceutical", count: 4 },
+  { id: 13, title: "Food Processing", count: 6 },
+  { id: 14, title: "Education", count: 5 },
+  { id: 15, title: "EV & Green Energy", count: 7 },
+];
